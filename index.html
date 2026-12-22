@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gowtham Pannem — Portfolio</title>
+  <meta name="description"
+    content="Gowtham Pannem — Aspiring Software Engineer | Java | MERN Stack | Backend Development. Portfolio showcasing projects, skills and education." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="preloader" id="preloader" role="status" aria-label="Loading portfolio">
+    <div class="preloader-content">
+      <div class="loader-orbit orbit-one"></div>
+      <div class="loader-orbit orbit-two"></div>
+      <div class="loader-core"><span>GP</span></div>
+      <div class="loader-kicker">✧ SOFTWARE ENGINEER PORTFOLIO</div>
+      <h2>Gowtham Pannem</h2>
+      <div class="loader-status"><span class="loader-dot"></span><span id="loaderStatus">Initializing Portfolio
+          System...</span><b id="loaderPercent">0%</b></div>
+      <div class="loader-bar"><span id="loaderBar"></span></div>
+      <div class="loader-foot">BUILDING SOMETHING MEANINGFUL</div>
+    </div>
+  </div>
+  <div class="bg-aurora">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+  <div class="bg-grid"></div>
+  <div class="bg-noise"></div>
+  <div class="spotlight" id="spotlight"></div>
+  <div class="progress" id="progress"></div>
+
+  <nav id="nav">
+    <a href="#home" class="logo">GP</a>
+    <a href="#about" class="link">About</a>
+    <a href="#skills" class="link">Skills</a>
+    <a href="#projects" class="link">Projects</a>
+    <a href="#journey" class="link">Journey</a>
+    <a href="#contact" class="link">Contact</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <a href="#resume" class="cta-sm">Resume</a>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge reveal"><span class="pulse"></span> B.Tech Computer Science &amp; Artificial Intelligence —
+          Class of 2028</div>
+        <h1 class="reveal d1">Hi, I'm <span class="grad">Gowtham Pannem</span></h1>
+        <div class="typing reveal d2">I'm an aspiring <span class="word" id="typed"></span><span class="caret"></span>
+        </div>
+        <p class="lead reveal d3">A B.Tech student in Computer Science and Artificial Intelligence at Sri Vasavi
+          Engineering College. I focus on Java, Data Structures and Algorithms, Object-Oriented Programming, and MERN
+          stack development. I enjoy understanding how applications work end to end and building practical projects.</p>
+        <div class="hero-actions reveal d4">
+          <a href="#projects" class="btn btn-primary magnetic">View my work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg></a>
+          <a href="Gowtham_Pannem_Resume.pdf" download class="btn btn-ghost magnetic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" />
+            </svg> Download CV</a>
+        </div>
+        <div class="socials reveal d4">
+          <a href="https://github.com/Gowtham2007-code" target="_blank" rel="noopener" aria-label="GitHub"><svg
+              viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .5z" />
+            </svg></a>
+          <a href="https://www.linkedin.com/in/gowtham-pannem-a6b1b1318" target="_blank" rel="noopener"
+            aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z" />
+            </svg></a>
+          <a href="https://leetcode.com/u/pannemgowtham/" target="_blank" rel="noopener" aria-label="LeetCode">LC</a>
+          <a href="https://www.geeksforgeeks.org/user/gowthamparzr7/" target="_blank" rel="noopener"
+            aria-label="GeeksforGeeks">GfG</a>
+          <a href="mailto:gowthampannem2007@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="3" />
+              <path d="M2 7l10 7 10-7" />
+            </svg></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal d2">
+        <div class="orbit"><span class="dot"></span></div>
+        <div class="orbit o2"><span class="dot"></span></div>
+        <div class="avatar">
+          <div class="avatar-inner">
+            <div>
+              <div class="initials">GP</div>
+              <div style="margin-top:8px">Gowtham Pannem</div>
+            </div>
+          </div>
+        </div>
+        <div class="float-card fc1">
+          <div class="ic">🎓</div>
+          <div><strong>B.Tech CSE (AI)</strong><span>Sri Vasavi Engineering College</span></div>
+        </div>
+        <div class="float-card fc2">
+          <div class="ic">🚀</div>
+          <div><strong>2 MERN Projects</strong><span>Built &amp; developed</span></div>
+        </div>
+        <div class="float-card fc3">
+          <div class="ic">☕</div>
+          <div><strong>Java &amp; DSA</strong><span>Consistent problem-solving practice</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-ind">
+      <div class="mouse"></div>Scroll
+    </div>
+  </header>
+
+  <div class="tech-ticker" aria-label="Technologies and skills">
+    <div class="ticker-label"><span class="ticker-live"></span> TECH STACK</div>
+    <div class="ticker-window">
+      <div class="ticker-track">
+        <div class="ticker-set">
+          <span class="ticker-item"><i class="ticker-icon java">☕</i>Java</span>
+          <span class="ticker-item"><i class="ticker-icon dsa">⌘</i>Data Structures &amp; Algorithms</span>
+          <span class="ticker-item"><i class="ticker-icon react">⚛</i>React.js</span>
+          <span class="ticker-item"><i class="ticker-icon node">⬢</i>Node.js</span>
+          <span class="ticker-item"><i class="ticker-icon express">Ｅ</i>Express.js</span>
+          <span class="ticker-item"><i class="ticker-icon mongo">◈</i>MongoDB</span>
+          <span class="ticker-item"><i class="ticker-icon sql">▤</i>MySQL</span>
+          <span class="ticker-item"><i class="ticker-icon git">⌥</i>Git &amp; GitHub</span>
+          <span class="ticker-item"><i class="ticker-icon linux">🐧</i>Linux</span>
+        </div>
+        <div class="ticker-set" aria-hidden="true">
+          <span class="ticker-item"><i class="ticker-icon java">☕</i>Java</span>
+          <span class="ticker-item"><i class="ticker-icon dsa">⌘</i>Data Structures &amp; Algorithms</span>
+          <span class="ticker-item"><i class="ticker-icon react">⚛</i>React.js</span>
+          <span class="ticker-item"><i class="ticker-icon node">⬢</i>Node.js</span>
+          <span class="ticker-item"><i class="ticker-icon express">Ｅ</i>Express.js</span>
+          <span class="ticker-item"><i class="ticker-icon mongo">◈</i>MongoDB</span>
+          <span class="ticker-item"><i class="ticker-icon sql">▤</i>MySQL</span>
+          <span class="ticker-item"><i class="ticker-icon git">⌥</i>Git &amp; GitHub</span>
+          <span class="ticker-item"><i class="ticker-icon linux">🐧</i>Linux</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">01 — About me</div>
+        <h2>Curious mind. <em>Fast learner.</em> Ready to build.</h2>
+      </div>
+      <div class="bento">
+        <div class="card b-intro reveal">
+          <div>
+            <h3>Software engineering student focused on Java, DSA and full-stack development.</h3>
+            <p>I'm a B.Tech student specialising in Computer Science and Artificial Intelligence at Sri Vasavi
+              Engineering College (graduating 2028). My foundations are in Java, Data Structures and Algorithms, and
+              Object-Oriented Programming.</p>
+            <p>I have built MERN stack applications involving authentication, CRUD workflows, REST APIs and database
+              integration. I am strengthening my backend fundamentals, learning Linux, and continuously improving
+              through DSA practice. I am interested in software development and backend engineering opportunities.</p>
+          </div>
+          <div class="chip-row">
+            <span class="chip">🎯 Software / Backend Engineer</span>
+            <span class="chip">📍 Andhra Pradesh, India</span>
+            <span class="chip">🌱 Always learning</span>
+          </div>
+        </div>
+        <div class="card b-stat reveal d1">
+          <div class="num" data-count="8.0">8.0</div>
+          <div class="lbl">B.Tech CGPA / 10</div>
+        </div>
+        <div class="card b-stat reveal d2">
+          <div class="num" data-count="2">0</div>
+          <div class="lbl">MERN projects built</div>
+        </div>
+        <div class="card b-stat reveal d1">
+          <div class="num" data-count="1">0</div>
+          <div class="lbl">Certification (NPTEL Java, 90%)</div>
+        </div>
+        <div class="card b-stat reveal d2">
+          <div class="num" data-count="300">0</div>
+          <div class="lbl">DSA problems solved (200+ LeetCode, 100+ GfG)</div>
+        </div>
+        <div class="card b-loc reveal">
+          <div class="globe"></div>
+          <div>
+            <h4>Based in Andhra Pradesh, India</h4>
+            <p>India Standard Time (IST, GMT+5:30)</p>
+          </div>
+        </div>
+        <div class="card b-interests reveal d1">
+          <h4>Currently exploring</h4>
+          <div class="chip-row">
+            <span class="chip">🐧 Linux</span><span class="chip">🤖 Machine Learning</span><span class="chip">🧠 Deep
+              Learning</span><span class="chip">✨ Generative AI</span>
+          </div>
+        </div>
+        <div class="card b-lang reveal d2">
+          <h4>Languages I speak</h4>
+          <div class="chip-row"><span class="chip">English</span><span class="chip">Telugu</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">02 — Skills</div>
+        <h2>My toolkit, <em>sharpened through projects.</em></h2>
+        <p>Developed through coursework, hands-on MERN projects, and regular problem-solving practice on LeetCode and
+          GeeksforGeeks.</p>
+      </div>
+      <div class="skills-wrap">
+        <div class="card skill-group reveal">
+          <h3><span class="ic">⚙️</span> Technical skills</h3>
+          <p>Core competencies I use day-to-day.</p>
+          <div class="bar">
+            <div class="bar-top"><span>Java</span><span>Strong</span></div>
+            <div class="bar-track">
+              <div class="bar-fill" data-w="85"></div>
+            </div>
+          </div>
+          <div class="bar">
+            <div class="bar-top"><span>Data Structures &amp; Algorithms</span><span>Practicing</span></div>
+            <div class="bar-track">
+              <div class="bar-fill" data-w="78"></div>
+            </div>
+          </div>
+          <div class="bar">
+            <div class="bar-top"><span>React.js / Node.js / Express.js</span><span>Working knowledge</span></div>
+            <div class="bar-track">
+              <div class="bar-fill" data-w="75"></div>
+            </div>
+          </div>
+          <div class="bar">
+            <div class="bar-top"><span>MongoDB / MySQL (DBMS)</span><span>Working knowledge</span></div>
+            <div class="bar-track">
+              <div class="bar-fill" data-w="72"></div>
+            </div>
+          </div>
+          <div class="bar">
+            <div class="bar-top"><span>Python / C (Basic)</span><span>Basic</span></div>
+            <div class="bar-track">
+              <div class="bar-fill" data-w="50"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card skill-group reveal d1">
+          <h3><span class="ic">🧰</span> Tools &amp; technologies</h3>
+          <p>What I build and ship with.</p>
+          <div class="tools-grid">
+            <div class="tool"><span class="t-ic">⚛️</span>React.js</div>
+            <div class="tool"><span class="t-ic">🟩</span>Node.js</div>
+            <div class="tool"><span class="t-ic">🚂</span>Express.js</div>
+            <div class="tool"><span class="t-ic">🍃</span>MongoDB</div>
+            <div class="tool"><span class="t-ic">🗄️</span>MySQL</div>
+            <div class="tool"><span class="t-ic">☕</span>Java</div>
+            <div class="tool"><span class="t-ic">🐙</span>Git &amp; GitHub</div>
+            <div class="tool"><span class="t-ic">💻</span>VS Code</div>
+            <div class="tool"><span class="t-ic">🌐</span>HTML / CSS / JS</div>
+          </div>
+        </div>
+        <div class="card skill-group reveal" style="grid-column:1/-1">
+          <h3><span class="ic">🤝</span> Soft skills</h3>
+          <p>How I work with people.</p>
+          <div class="chip-row">
+            <span class="chip">Problem solving</span><span class="chip">Team collaboration</span><span
+              class="chip">Willingness to learn</span><span class="chip">Adaptability</span><span class="chip">Quick
+              learner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">03 — Projects</div>
+        <h2>Things I've built <em>&amp; learned from.</em></h2>
+      </div>
+      <div class="filters reveal">
+        <button class="filter active" data-f="all">All</button>
+        <button class="filter" data-f="mern">MERN Stack</button>
+
+      </div>
+      <div class="projects">
+        <article class="card project tilt reveal" data-cat="mern">
+          <div class="thumb t1">
+            <img src="images/campus-service.png" alt="Campus Service Request and Management System screenshot"
+              loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span>MERN Stack · Major Project</span><span>★ Featured</span></div>
+            <h3>Campus Service Request &amp; Management System <span class="arrow">↗</span></h3>
+            <p>A full-stack app where students raise campus service requests and admins track them. Includes student
+              &amp; admin authentication, status tracking and department-based request categorisation.</p>
+            <div class="tags"><span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span></div>
+            <div class="links"><a href="https://campus-service-request-and-manageme.vercel.app/" target="_blank"
+                rel="noopener">● Live demo</a><a
+                href="https://github.com/Gowtham2007-code/-Campus-Service-Request-and-Management-System" target="_blank"
+                rel="noopener">⌥ Source code</a></div>
+          </div>
+        </article>
+        <article class="card project tilt reveal d1" data-cat="mern">
+          <div class="thumb t2">
+            <img src="images/student-management.png" alt="Student Management System screenshot" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span>MERN Stack · Minor Project</span><span>CRUD</span></div>
+            <h3>Student Management System <span class="arrow">↗</span></h3>
+            <p>A full-stack student management application with student record management and complete CRUD operations
+              built on the MERN stack.</p>
+            <div class="tags"><span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span></div>
+            <div class="links"><a href="https://student-management-system-one-tau-25.vercel.app/" target="_blank"
+                rel="noopener">● Live demo</a><a href="https://github.com/Gowtham2007-code/Student-Management-System"
+                target="_blank" rel="noopener">⌥ Source code</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">04 — Journey</div>
+        <h2>Education <em>&amp; technical journey.</em></h2>
+      </div>
+      <div class="tl-wrap">
+        <div class="reveal">
+          <h3 class="col-title">🎓 Education</h3>
+          <div class="timeline">
+            <div class="tl-item card">
+              <span class="when">2024 — 2028</span>
+              <h4>B.Tech — Computer Science &amp; Artificial Intelligence</h4>
+              <div class="org">Sri Vasavi Engineering College</div>
+              <p>Focus areas: Java, Data Structures &amp; Algorithms, OOP, DBMS, Operating Systems and Computer
+                Networks.</p>
+              <div class="grade">CGPA <b>8.0 / 10</b></div>
+            </div>
+            <div class="tl-item card">
+              <span class="when">2022 — 2024</span>
+              <h4>Intermediate</h4>
+              <div class="org">Sri Medhavi Junior College</div>
+              <div class="grade">Percentage <b>84%</b></div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal d1">
+          <h3 class="col-title">📚 Technical Activities &amp; Training</h3>
+          <div class="timeline">
+            <div class="tl-item card">
+              <span class="when">2026</span>
+              <h4>Generative AI Training</h4>
+              <div class="org">CSI Hyderabad Chapter</div>
+              <ul>
+                <li>Studied AI fundamentals and explored the use of generative AI tools for problem-solving and
+                  application development.</li>
+                <li>Completed the training assessments and prepared a project report and presentation.</li>
+              </ul>
+            </div>
+            <div class="tl-item card">
+              <span class="when">Workshops &amp; Events</span>
+              <h4>Technical Learning Activities</h4>
+              <div class="org">College technical activities</div>
+              <ul>
+                <li>Git &amp; GitHub Workshop — learned version-control fundamentals and essential Git commands.</li>
+                <li>HackWave — participated in an event covering cybersecurity fundamentals.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certs">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">05 — Certifications &amp; achievements</div>
+        <h2>Proof of <em>continuous learning.</em></h2>
+      </div>
+      <div class="certs">
+        <div class="card cert reveal">
+          <div class="c-top">
+            <div class="c-ic">☕</div><span class="c-year">NPTEL</span>
+          </div>
+          <h4>Java Programming</h4>
+          <p>NPTEL · Score: 90%</p>
+        </div>
+        <div class="card cert reveal d2">
+          <div class="c-top">
+            <div class="c-ic">⭐</div><span class="c-year">LeetCode</span>
+          </div>
+          <h4>200+ Problems Solved</h4>
+          <p>DSA practice in Java</p><a href="https://leetcode.com/u/pannemgowtham/" target="_blank" rel="noopener">View
+            profile →</a>
+        </div>
+        <div class="card cert reveal">
+          <div class="c-top">
+            <div class="c-ic">🧠</div><span class="c-year">GfG</span>
+          </div>
+          <h4>100+ Problems Solved</h4>
+          <p>GeeksforGeeks</p><a href="https://www.geeksforgeeks.org/user/gowthamparzr7/" target="_blank"
+            rel="noopener">View profile →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" style="padding-top:40px">
+    <div class="container">
+      <div class="resume-cta reveal">
+        <div class="eyebrow" style="justify-content:center">Hiring?</div>
+        <h2>Let's build something great together.</h2>
+        <p>I am working toward software development and backend engineering opportunities. Explore my projects or send
+          me a message.</p>
+        <div class="hero-actions">
+          <a href="Gowtham_Pannem_Resume.pdf" class="btn btn-primary magnetic" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" />
+            </svg> Download resume</a>
+          <a href="#contact" class="btn btn-ghost magnetic">Get in touch
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">06 — Contact</div>
+        <h2>Say hello. <em>I don't bite.</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="card c-row reveal">
+            <div class="c-ic">✉️</div>
+            <div><small>Email</small><strong>gowthampannem2007@gmail.com</strong></div><button class="copy"
+              data-copy="gowthampannem2007@gmail.com">Copy</button>
+          </div>
+          <div class="card c-row reveal d1">
+            <div class="c-ic">📞</div>
+            <div><small>Phone</small><strong>+91 8919535585</strong></div><button class="copy"
+              data-copy="+91 8919535585">Copy</button>
+          </div>
+          <div class="card c-row reveal d2">
+            <div class="c-ic">📍</div>
+            <div><small>Location</small><strong>Andhra Pradesh, India</strong></div>
+          </div>
+          <div class="card c-row reveal d3">
+            <div class="c-ic">🔗</div>
+            <div><small>LinkedIn</small><strong><a href="https://www.linkedin.com/in/gowtham-pannem-a6b1b1318"
+                  target="_blank" rel="noopener">gowtham-pannem-a6b1b1318</a></strong></div>
+          </div>
+        </div>
+        <form class="card reveal d1" id="contactForm">
+          <div class="row">
+            <div class="field"><input type="text" id="n" placeholder=" " required /><label for="n">Your name</label>
+            </div>
+            <div class="field"><input type="email" id="e" placeholder=" " required /><label for="e">Email
+                address</label></div>
+          </div>
+          <div class="field"><input type="text" id="c" placeholder=" " /><label for="c">Company / Recruiter
+              (optional)</label></div>
+          <div class="field"><textarea id="m" placeholder=" " required></textarea><label for="m">Your message</label>
+          </div>
+          <button type="submit" class="btn btn-primary magnetic">Send message
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg></button>
+          <p class="form-note" id="formStatus" role="status" aria-live="polite">Your message will be sent directly to my
+            Gmail inbox.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div class="big">GOWTHAM PANNEM</div>
+        <span>© <span id="yr"></span> Gowtham Pannem. Designed &amp; built with ♥.</span>
+        <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Copied to clipboard ✓</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
